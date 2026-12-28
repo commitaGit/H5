@@ -22,6 +22,7 @@
 		  <el-menu-item index="1-4">子菜单4</el-menu-item>
 		  <el-menu-item index="1-5">子菜单5</el-menu-item>
 		  <el-menu-item index="1-6">子菜单6</el-menu-item>
+          <el-menu-item index="1-7" v-on:click="openCalculator">计算器</el-menu-item>
         </el-menu-item-group>
       </el-submenu>
 	  <el-submenu index="2">
@@ -69,6 +70,9 @@
 	  },
 	  onei3:function(){
 	  	this.$router.push({path:'/menutree'})  
+	  },
+	  openCalculator:function(){
+	  	this.$router.push({path:'/calculator'})
 	  }
     }
   }
