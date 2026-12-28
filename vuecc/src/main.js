@@ -7,6 +7,7 @@ import VRouter from 'vue-router'
 import menutwo from './pages/menu-two.vue'
 import menuone from './pages/menu-one.vue'
 import menutree from './pages/menu-tree.vue'
+import calculator from './pages/calculator.vue'
 import axios from 'axios'
 
 
@@ -33,6 +34,11 @@ const router=new VRouter({
 				path:'/menutree',
 				name:'menutree',
 				component:menuone
+		},
+		{
+				path:'/calculator',
+				name:'calculator',
+				component:calculator
 		}
 		]
 	
